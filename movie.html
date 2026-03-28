@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinephilia | Detail du film</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script type="module" src="./scripts/pages/movie.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html">Cinephilia</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="site-nav__link" href="./index.html">Accueil</a>
+        <a class="site-nav__link" href="./search.html">Recherche</a>
+      </nav>
+    </header>
+
+    <main class="section">
+      <a class="back-link" href="./search.html">Retour a la recherche</a>
+      <p id="movie-status" class="status" role="status" aria-live="polite">Chargement du film...</p>
+      <article id="movie-details" class="movie-layout"></article>
+    </main>
+  </body>
+</html>

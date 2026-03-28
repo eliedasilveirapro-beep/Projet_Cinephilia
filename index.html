@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinephilia | Films tendances</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script type="module" src="./scripts/pages/index.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html">Cinephilia</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="site-nav__link site-nav__link--active" href="./index.html">Accueil</a>
+        <a class="site-nav__link" href="./search.html">Recherche</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Cinema de village, grands films</p>
+          <h1>Les films qui font parler d'eux en ce moment</h1>
+          <p class="hero__text">
+            Une selection de films populaires pour donner envie aux jeunes des villages alentours
+            de venir decouvrir la programmation.
+          </p>
+          <a class="button button--primary" href="./search.html">Rechercher un film</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section__heading">
+          <div>
+            <p class="eyebrow">Tendances</p>
+            <h2>Notre selection</h2>
+          </div>
+          <button id="load-more-trending" class="button button--secondary" type="button">
+            Charger plus de films de 2024
+          </button>
+        </div>
+
+        <p id="trending-status" class="status" role="status" aria-live="polite"></p>
+        <div id="trending-grid" class="movies-grid"></div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinephilia | Recherche</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script type="module" src="./scripts/pages/search.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html">Cinephilia</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="site-nav__link" href="./index.html">Accueil</a>
+        <a class="site-nav__link site-nav__link--active" href="./search.html">Recherche</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="search-hero">
+        <p class="eyebrow">Recherche en temps reel</p>
+        <h1>Trouvez un film en quelques lettres</h1>
+        <p class="hero__text">
+          Saisissez un titre en anglais pour obtenir les meilleurs resultats depuis OMDb.
+        </p>
+
+        <label class="search-box" for="movie-search">
+          <span class="search-box__label">Titre du film</span>
+          <input
+            id="movie-search"
+            name="movie-search"
+            type="search"
+            placeholder="Exemple : Guardians of the Galaxy"
+            autocomplete="off"
+          />
+        </label>
+      </section>
+
+      <section class="section">
+        <div class="section__heading">
+          <div>
+            <p class="eyebrow">Resultats</p>
+            <h2>Films trouves</h2>
+          </div>
+          <button id="load-more-search" class="button button--secondary is-hidden" type="button">
+            Charger plus de resultats
+          </button>
+        </div>
+
+        <p id="search-status" class="status" role="status" aria-live="polite">
+          Commencez a taper pour lancer une recherche.
+        </p>
+        <div id="search-results" class="movies-grid"></div>
+      </section>
+    </main>
+  </body>
+</html>
